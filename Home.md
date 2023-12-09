@@ -1,5 +1,14 @@
 Welcome to the Flowless wiki!
 
+## In FXML use
+Since fxml is loaded, it requires no-parameter construction. So it needs to be wrapped with <content>.
+```fxml
+<VirtualizedScrollPane>
+    <content>
+    </content>
+</VirtualizedScrollPane>
+```
+
 ## CSS Reference Guide
 
 ### Pseudo states
